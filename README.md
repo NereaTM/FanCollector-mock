@@ -17,5 +17,5 @@ Este proyecto levanta un servidor WireMock con respuestas mockeadas para:
 
 
 ## Licencia
-Proyecto escolar de DAM Curso 2025–2026. Programación de servicios
+Proyecto escolar de DAM Curso 2025–2026. Acceso a datos
 
