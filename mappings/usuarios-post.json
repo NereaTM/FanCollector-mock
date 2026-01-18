@@ -1,0 +1,13 @@
+{
+  "request": {
+    "method": "POST",
+    "urlPattern": "/usuarios"
+  },
+  "response": {
+    "status": 201,
+    "bodyFileName": "usuario-ok.json",
+    "headers": {
+      "Content-Type": "application/json"
+    }
+  }
+}

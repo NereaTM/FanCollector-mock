@@ -1,0 +1,13 @@
+{
+  "request": {
+    "method": "PATCH",
+    "urlPattern": "/colecciones/[0-9]+/publico"
+  },
+  "response": {
+    "status": 200,
+    "bodyFileName": "coleccion-ok.json",
+    "headers": {
+      "Content-Type": "application/json"
+    }
+  }
+}

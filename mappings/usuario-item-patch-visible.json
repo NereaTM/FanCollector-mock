@@ -1,0 +1,13 @@
+{
+  "request": {
+    "method": "PATCH",
+    "urlPattern": "/usuario-items/[0-9]+/visible"
+  },
+  "response": {
+    "status": 200,
+    "bodyFileName": "usuario-item-ok.json",
+    "headers": {
+      "Content-Type": "application/json"
+    }
+  }
+}

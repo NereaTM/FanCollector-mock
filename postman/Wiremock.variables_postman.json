@@ -1,0 +1,31 @@
+{
+  "id": "wiremock-env",
+  "name": "Wiremock",
+  "values": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8089",
+      "enabled": true
+    },
+    {
+      "key": "test_email",
+      "value": "",
+      "enabled": true
+    },
+    {
+      "key": "usuarioId",
+      "value": "",
+      "enabled": true
+    },
+    {
+      "key": "coleccionId",
+      "value": "",
+      "enabled": true
+    },
+    {
+      "key": "itemId",
+      "value": "",
+      "enabled": true
+    }
+  ]
+}

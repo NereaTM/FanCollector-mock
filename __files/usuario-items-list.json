@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "idUsuario": 1,
+    "nombreUsuario": "Nerea Test",
+    "idColeccion": 1,
+    "nombreColeccion": "BTS Love Yourself Collection",
+    "idItem": 5,
+    "nombreItem": "RM - Map of the Soul 7 Photocard",
+    "estado": "TENGO",
+    "cantidad": 2,
+    "notas": "En perfecto estado, con sobre original",
+    "esVisible": true,
+    "fechaRegistro": "2025-12-06T09:15:00"
+  },
+  {
+    "id": 2,
+    "idUsuario": 1,
+    "nombreUsuario": "Nerea Test",
+    "idColeccion": 2,
+    "nombreColeccion": "Pokemon Primera Generacion",
+    "idItem": 8,
+    "nombreItem": "Charizard Holo Primera Edicion",
+    "estado": "BUSCO",
+    "cantidad": 0,
+    "notas": "Dispuesto a intercambiar o comprar",
+    "esVisible": true,
+    "fechaRegistro": "2025-12-07T14:30:00"
+  }
+]

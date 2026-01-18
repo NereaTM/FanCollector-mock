@@ -1,0 +1,13 @@
+{
+  "request": {
+    "method": "POST",
+    "urlPattern": "/usuario-items"
+  },
+  "response": {
+    "status": 201,
+    "bodyFileName": "usuario-item-ok.json",
+    "headers": {
+      "Content-Type": "application/json"
+    }
+  }
+}

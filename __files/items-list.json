@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "idColeccion": 1,
+    "nombreColeccion": "BTS Love Yourself Collection",
+    "nombre": "RM - Map of the Soul 7 Photocard",
+    "descripcion": "Photocard oficial de RM del album MOTS:7",
+    "imagenUrl": "ejemplo/rm-photocard.jpg",
+    "tipo": "Photocard",
+    "rareza": "RARO",
+    "anioLanzamiento": 2020
+  },
+  {
+    "id": 2,
+    "idColeccion": 2,
+    "nombreColeccion": "Pokemon Primera Generacion",
+    "nombre": "Charizard Holo Primera Edicion",
+    "descripcion": "Carta holografica de Charizard del set base",
+    "imagenUrl": "ejemplo/charizard.jpg",
+    "tipo": "Trading Card",
+    "rareza": "LEGENDARIO",
+    "anioLanzamiento": 1999
+  }
+]

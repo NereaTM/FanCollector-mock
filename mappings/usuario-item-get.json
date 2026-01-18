@@ -1,0 +1,14 @@
+{
+  "request": {
+    "method": "GET",
+    "urlPattern": "/usuario-items(\\?.*)?",
+    "queryParameters": {}
+  },
+  "response": {
+    "status": 200,
+    "bodyFileName": "usuario-items-list.json",
+    "headers": {
+      "Content-Type": "application/json"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": 1,
+  "idColeccion": 1,
+  "nombreColeccion": "BTS Love Yourself Collection",
+  "nombre": "RM - Map of the Soul 7 Photocard",
+  "descripcion": "Photocard oficial de RM del album MOTS:7",
+  "imagenUrl": "ejemplo/rm-photocard.jpg",
+  "tipo": "Photocard",
+  "rareza": "RARO",
+  "anioLanzamiento": 2020
+}

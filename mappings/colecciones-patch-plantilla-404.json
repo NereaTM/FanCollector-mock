@@ -1,0 +1,14 @@
+{
+  "priority": 1,
+  "request": {
+    "method": "PATCH",
+    "urlPattern": "/colecciones/999/plantilla"
+  },
+  "response": {
+    "status": 404,
+    "bodyFileName": "error-404.json",
+    "headers": {
+      "Content-Type": "application/json"
+    }
+  }
+}

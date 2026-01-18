@@ -1,0 +1,13 @@
+{
+  "request": {
+    "method": "PUT",
+    "urlPattern": "/usuarios/[0-9]+"
+  },
+  "response": {
+    "status": 200,
+    "bodyFileName": "usuario-ok.json",
+    "headers": {
+      "Content-Type": "application/json"
+    }
+  }
+}

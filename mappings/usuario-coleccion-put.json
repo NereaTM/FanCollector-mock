@@ -1,0 +1,13 @@
+{
+  "request": {
+    "method": "PUT",
+    "urlPattern": "/usuario-colecciones/[0-9]+"
+  },
+  "response": {
+    "status": 200,
+    "bodyFileName": "usuario-coleccion-ok.json",
+    "headers": {
+      "Content-Type": "application/json"
+    }
+  }
+}

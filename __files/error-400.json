@@ -1,0 +1,7 @@
+{
+  "statusCode": 400,
+  "message": "Error de validacion",
+  "errors": {
+    "campo": "Descripción del error"
+  }
+}

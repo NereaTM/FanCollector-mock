@@ -1,0 +1,13 @@
+{
+  "request": {
+    "method": "PATCH",
+    "urlPattern": "/items/[0-9]+/rareza"
+  },
+  "response": {
+    "status": 200,
+    "bodyFileName": "item-ok.json",
+    "headers": {
+      "Content-Type": "application/json"
+    }
+  }
+}

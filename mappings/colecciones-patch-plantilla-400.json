@@ -1,0 +1,19 @@
+{
+  "priority": 2,
+  "request": {
+    "method": "PATCH",
+    "urlPattern": "/colecciones/[0-9]+/plantilla",
+    "bodyPatterns": [
+      {
+        "absent": "usableComoPlantilla"
+      }
+    ]
+  },
+  "response": {
+    "status": 400,
+    "bodyFileName": "error-400.json",
+    "headers": {
+      "Content-Type": "application/json"
+    }
+  }
+}

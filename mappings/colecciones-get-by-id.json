@@ -1,0 +1,14 @@
+{
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPattern": "/colecciones/[0-9]+"
+  },
+  "response": {
+    "status": 200,
+    "bodyFileName": "coleccion-ok.json",
+    "headers": {
+      "Content-Type": "application/json"
+    }
+  }
+}

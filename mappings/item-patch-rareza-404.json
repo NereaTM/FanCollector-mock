@@ -1,0 +1,14 @@
+{
+  "priority": 1,
+  "request": {
+    "method": "PATCH",
+    "urlPattern": "/items/999/rareza"
+  },
+  "response": {
+    "status": 404,
+    "bodyFileName": "error-404.json",
+    "headers": {
+      "Content-Type": "application/json"
+    }
+  }
+}

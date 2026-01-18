@@ -1,0 +1,19 @@
+{
+  "priority": 1,
+  "request": {
+    "method": "POST",
+    "urlPattern": "/items",
+    "bodyPatterns": [
+      {
+        "matchesJsonPath": "$[?(@.nombre == '')]"
+      }
+    ]
+  },
+  "response": {
+    "status": 400,
+    "bodyFileName": "error-400.json",
+    "headers": {
+      "Content-Type": "application/json"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+
+{
+  "request": {
+    "method": "POST",
+    "urlPattern": "/colecciones"
+  },
+  "response": {
+    "status": 201,
+    "bodyFileName": "coleccion-ok.json",
+    "headers": {
+      "Content-Type": "application/json"
+    }
+  }
+}

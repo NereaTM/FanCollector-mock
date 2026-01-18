@@ -1,0 +1,19 @@
+{
+  "priority": 2,
+  "request": {
+    "method": "PATCH",
+    "urlPattern": "/usuario-items/[0-9]+/visible",
+    "bodyPatterns": [
+      {
+        "absent": "esVisible"
+      }
+    ]
+  },
+  "response": {
+    "status": 400,
+    "bodyFileName": "error-400.json",
+    "headers": {
+      "Content-Type": "application/json"
+    }
+  }
+}

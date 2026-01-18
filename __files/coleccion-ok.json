@@ -1,0 +1,12 @@
+{
+  "id": 1,
+  "idCreador": 1,
+  "nombreCreador": "Nerea Test",
+  "nombre": "BTS Love Yourself Collection",
+  "descripcion": "Coleccion completa de la era Love Yourself",
+  "categoria": "KPOP",
+  "imagenPortada": "ejemplo/bts-ly.jpg",
+  "fechaCreacion": "2025-12-03T13:11:41",
+  "esPublica": true,
+  "usableComoPlantilla": false
+}

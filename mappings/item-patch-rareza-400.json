@@ -1,0 +1,19 @@
+{
+  "priority": 2,
+  "request": {
+    "method": "PATCH",
+    "urlPattern": "/items/[0-9]+/rareza",
+    "bodyPatterns": [
+      {
+        "absent": "rareza"
+      }
+    ]
+  },
+  "response": {
+    "status": 400,
+    "bodyFileName": "error-400.json",
+    "headers": {
+      "Content-Type": "application/json"
+    }
+  }
+}

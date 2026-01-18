@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "idUsuario": 1,
+    "idColeccion": 1,
+    "esFavorita": true,
+    "esCreador": true,
+    "fechaAgregada": "2025-12-03T13:15:00"
+  },
+  {
+    "id": 2,
+    "idUsuario": 1,
+    "idColeccion": 2,
+    "esFavorita": false,
+    "esCreador": false,
+    "fechaAgregada": "2025-12-05T14:20:00"
+  }
+]

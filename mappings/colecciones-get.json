@@ -1,0 +1,14 @@
+{
+  "request": {
+    "method": "GET",
+    "urlPattern": "/colecciones(\\?.*)?",
+    "queryParameters": {}
+  },
+  "response": {
+    "status": 200,
+    "bodyFileName": "colecciones-list.json",
+    "headers": {
+      "Content-Type": "application/json"
+    }
+  }
+}

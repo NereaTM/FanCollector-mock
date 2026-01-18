@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "nombre": "Nerea Test",
+    "email": "nerea.test@gmail.com",
+    "rol": "USER",
+    "urlAvatar": "ejemplo/nerea.jpg",
+    "descripcion": "Fan de BTS y anime",
+    "contactoPublico": "@nereatest",
+    "fechaRegistro": "2025-12-01T10:30:00"
+  },
+  {
+    "id": 2,
+    "nombre": "Juan Test",
+    "email": "juan.test@gmail.com",
+    "rol": "ADMIN",
+    "urlAvatar": "ejemplo/juan.jpg",
+    "descripcion": "Coleccionista de Pokemon",
+    "contactoPublico": "@juantest",
+    "fechaRegistro": "2025-11-15T08:20:00"
+  }
+]

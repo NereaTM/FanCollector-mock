@@ -1,0 +1,14 @@
+{
+  "id": 1,
+  "idUsuario": 1,
+  "nombreUsuario": "Nerea Test",
+  "idColeccion": 1,
+  "nombreColeccion": "BTS Love Yourself Collection",
+  "idItem": 5,
+  "nombreItem": "RM - Map of the Soul 7 Photocard",
+  "estado": "TENGO",
+  "cantidad": 2,
+  "notas": "En perfecto estado, con sobre original",
+  "esVisible": true,
+  "fechaRegistro": "2025-12-06T09:15:00"
+}

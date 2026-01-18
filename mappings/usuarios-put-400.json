@@ -1,0 +1,19 @@
+{
+  "priority": 2,
+  "request": {
+    "method": "PUT",
+    "urlPattern": "/usuarios/[0-9]+",
+    "bodyPatterns": [
+      {
+        "matchesJsonPath": "$[?(@.email == '')]"
+      }
+    ]
+  },
+  "response": {
+    "status": 400,
+    "bodyFileName": "error-400.json",
+    "headers": {
+      "Content-Type": "application/json"
+    }
+  }
+}

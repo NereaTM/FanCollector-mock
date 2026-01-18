@@ -1,0 +1,14 @@
+{
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPattern": "/usuarios/[0-9]+"
+  },
+  "response": {
+    "status": 200,
+    "bodyFileName": "usuario-ok.json",
+    "headers": {
+      "Content-Type": "application/json"
+    }
+  }
+}

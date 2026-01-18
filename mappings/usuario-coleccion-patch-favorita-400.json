@@ -1,0 +1,19 @@
+{
+  "priority": 2,
+  "request": {
+    "method": "PATCH",
+    "urlPattern": "/usuario-colecciones/[0-9]+/favorita",
+    "bodyPatterns": [
+      {
+        "absent": "esFavorita"
+      }
+    ]
+  },
+  "response": {
+    "status": 400,
+    "bodyFileName": "error-400.json",
+    "headers": {
+      "Content-Type": "application/json"
+    }
+  }
+}

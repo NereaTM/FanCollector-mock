@@ -1,0 +1,9 @@
+{
+  "request": {
+    "method": "DELETE",
+    "urlPattern": "/items/[0-9]+"
+  },
+  "response": {
+    "status": 204
+  }
+}
