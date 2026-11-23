@@ -15,7 +15,3 @@ Este proyecto levanta un servidor WireMock con respuestas mockeadas para:
 - Make (opcional, pero recomendado)
 - Newman (solo si quieres ejecutar los tests de Postman)
 
-
-## Licencia
-Proyecto escolar de DAM Curso 2025–2026. Acceso a datos
-
